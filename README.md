@@ -45,4 +45,4 @@ The website presents my introduction, technical skills, projects, and contact in
 **Task:** Week 1 – HTML Portfolio Website
 
 ## Author
-Gayathri
+Gayathri K
