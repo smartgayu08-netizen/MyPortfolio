@@ -3,6 +3,13 @@
 <html>
 <head>
     <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
@@ -18,86 +25,172 @@
         <a href="#contact">Contact</a>
     </nav>
 
-    <h2 id="home">Home</h2>
-    <p>Welcome to my portfolio website!</p>
+<section id="home">
+    <p class="home-greeting">WELCOME TO MY PORTFOLIO</p>
 
-    <section id="about">
-        <h2>About Me</h2>
+    <h2>Hi, I'm Gayathri!</h2>
 
-        <p>
-           1. Hello! I am Gayathri, a B.Tech Information Technology student.<br>
-           2. I am interested in web development and learning new technologies.<br>
-           3. I enjoy creating websites and developing my technical skills.
-        </p>
-    </section>
-    <br>
+    <h3>Aspiring Web Developer | IT Student</h3>
 
-    <img src="profile.avif" alt="Profile Photo" width="200">
+    <p>
+        I am passionate about technology, creativity, and building
+        meaningful digital experiences. I enjoy learning new
+        technologies and transforming ideas into practical solutions.
+    </p>
+
+    <a href="#projects" class="home-button">Explore My Work</a>
+</section>
+
+
+    
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-content">
+        <img src="profile.avif" alt="Gayathri Profile Photo">
+
+        <div class="about-text">
+            <h3>Get to Know Me!</h3>
+
+            <p>
+                Hello! I am Gayathri, a B.Tech Information
+                Technology student with a strong interest
+                in technology and innovation.
+            </p>
+
+            <p>
+                I enjoy exploring new technologies,
+                developing websites, and solving
+                programming challenges. I am always
+                excited to learn new skills and improve
+                my technical knowledge.
+            </p>
+
+            <p>
+                I believe in continuous learning,
+                creativity, and teamwork. My goal is to
+                become a skilled technology professional
+                and create solutions that make a positive
+                impact.
+            </p>
+
+            <div class="about-details">
+                <p><strong>Education:</strong> B.Tech – Information Technology</p>
+                <p><strong>Interests:</strong> Web Development, Programming, DSA</p>
+                <p><strong>Strengths:</strong> Problem Solving, Teamwork, Leadership</p>
+                <p><strong>Goal:</strong> Building Innovative Digital Solutions</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<br>
+    
 
 
 
-    <section id="skills">
-        <h2>My Skills</h2>
+    
+<section id="skills">
+    <h2>My Skills</h2>
 
-        <ul>
-            <h4>Languages</h4>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Java</li>
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>DSA</li>
-            <h4>Databases</h4>
-            <li>MySQL</li>
-            <h4>DevOps & Tools</h4>
-            <li>Git</li>
-            <li>Github</li>
-            
-        </ul>
-    </section>
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Programming Languages</h3>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Technologies</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Databases & Tools</h3>
+            <ul>
+                <li>MySQL</li>
+                <li>Git</li>
+                <li>GitHub</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
     <br><br>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+    
+<section id="projects">
 
-        <div>
-            <h3>Project 1: Ambulance Routing System</h3>
-            <p>A system to find the shortest route for emergency ambulances.</p>
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Ambulance Routing System</h3>
+            <p>A system designed to find the shortest route for emergency ambulances using Dijkstra's algorithm.</p>
+            <span>HTML | CSS | Data Structures</span>
         </div>
 
-        <div>
-            <h3>Project 2: Personal Portfolio</h3>
-            <p>A website to showcase my skills and achievements.</p>
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website to showcase my introduction, technical skills, projects and achievements.</p>
+            <span>HTML | CSS</span>
         </div>
 
-        <div>
-            <h3>Project 3: Dreams2Reality</h3>
-            <p>A website to manage and help Students and professionals.</p>
+        <div class="project-card">
+            <h3>Dreams2Reality</h3>
+            <p>A website designed to help students and professionals manage their goals and activities.</p>
+            <span>Web Development</span>
         </div>
 
-    </section>
+    </div>
+
+</section>
+
     <br>
     <br>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
+    
+<section id="contact">
 
-        <form>
-            <label>Name:</label>
-            <input type="text" placeholder="Enter your name">
-            <br><br>
+    <h2>Get In Touch</h2>
 
-            <label>Email:</label>
-            <input type="email" placeholder="Enter your email">
-            <br><br>
+    <p class="contact-description">
+        Have a question or want to connect?
+        Feel free to send me a message!
+    </p>
 
-            <label>Message:</label>
-            <textarea placeholder="Enter your message"></textarea>
-            <br><br>
+    <form class="contact-form">
 
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+        <label for="name">Your Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5"
+                  placeholder="Write your message"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
     <br><br>
 
     <footer>
