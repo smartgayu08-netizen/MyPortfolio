@@ -1,29 +1,36 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Gayathri, an aspiring web developer and B.Tech IT student.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>My Portfolio</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <header>
     <h1>My Portfolio</h1>
 </header>
-    
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode">&#9790;</button>
+</nav>
 
 <section id="home">
     <p class="home-greeting">WELCOME TO MY PORTFOLIO</p>
@@ -41,14 +48,11 @@
     <a href="#projects" class="home-button">Explore My Work</a>
 </section>
 
-
-    
-
 <section id="about">
     <h2>About Me</h2>
 
     <div class="about-content">
-        <img src="profile.avif" alt="Gayathri Profile Photo">
+        <img src="profile.avif" alt="Professional Profile Photo">
 
         <div class="about-text">
             <h3>Get to Know Me!</h3>
@@ -85,12 +89,6 @@
     </div>
 </section>
 
-<br>
-    
-
-
-
-    
 <section id="skills">
     <h2>My Skills</h2>
 
@@ -115,7 +113,7 @@
         </div>
 
         <div class="skill-card">
-            <h3>Databases & Tools</h3>
+            <h3>Databases &amp; Tools</h3>
             <ul>
                 <li>MySQL</li>
                 <li>Git</li>
@@ -126,41 +124,41 @@
     </div>
 </section>
 
-    <br><br>
-
-    
 <section id="projects">
-
     <h2>My Projects</h2>
 
     <div class="projects-container">
 
         <div class="project-card">
             <h3>Ambulance Routing System</h3>
-            <p>A system designed to find the shortest route for emergency ambulances using Dijkstra's algorithm.</p>
+            <p>
+                A system designed to find the shortest route for emergency
+                ambulances using Dijkstra's algorithm.
+            </p>
             <span>HTML | CSS | Data Structures</span>
         </div>
 
         <div class="project-card">
             <h3>Personal Portfolio</h3>
-            <p>A personal website to showcase my introduction, technical skills, projects and achievements.</p>
-            <span>HTML | CSS</span>
+            <p>
+                A personal website to showcase my introduction, technical
+                skills, projects and achievements.
+            </p>
+            <span>HTML | CSS | JavaScript</span>
         </div>
 
         <div class="project-card">
             <h3>Dreams2Reality</h3>
-            <p>A website designed to help students and professionals manage their goals and activities.</p>
+            <p>
+                A website designed to help students and professionals
+                manage their goals and activities.
+            </p>
             <span>Web Development</span>
         </div>
 
     </div>
-
 </section>
 
-    <br>
-    <br>
-
-    
 <section id="contact">
 
     <h2>Get In Touch</h2>
@@ -170,38 +168,55 @@
         Feel free to send me a message!
     </p>
 
-    <form class="contact-form">
+    <form id="contactForm" class="contact-form" novalidate>
 
         <label for="name">Your Name</label>
-        <input type="text" id="name"
-               placeholder="Enter your name" required>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required
+        >
+        <p id="nameError" class="error-msg" role="alert" aria-live="polite"></p>
 
         <label for="email">Your Email</label>
-        <input type="email" id="email"
-               placeholder="Enter your email" required>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+        >
+        <p id="emailError" class="error-msg" role="alert" aria-live="polite"></p>
 
         <label for="message">Your Message</label>
-        <textarea id="message" rows="5"
-                  placeholder="Write your message"
-                  required></textarea>
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message"
+            required
+        ></textarea>
+        <p id="messageError" class="error-msg" role="alert" aria-live="polite"></p>
 
         <button type="submit">Send Message</button>
+
+        <p id="formSuccess" class="form-success" role="status" aria-live="polite"></p>
 
     </form>
 
 </section>
 
-    <br><br>
+<footer>
+    <p>© 2026 Gayathri. All Rights Reserved.</p>
+    <p>Thank you for visiting my portfolio!</p>
+</footer>
 
-    <footer>
-        <p>© 2026 Gayathri. All Rights Reserved.</p>
-        <p>Thank you for visiting my portfolio!</p>
-    </footer>
+<button id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top">&uarr;</button>
 
-
-
-
-
-
+<script src="script.js"></script>
 </body>
 </html>
