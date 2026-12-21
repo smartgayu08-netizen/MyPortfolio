@@ -52,9 +52,11 @@ The following functionalities were tested:
 - Checking the valid email input behaviour.
 - Scrolling down and testing the back-to-top button.
 
-## Learning Resource
+### JavaScript Learning Resource
 
-[MDN Web Docs – JavaScript](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting)
+I referred to the MDN JavaScript First Steps guide to understand the fundamentals of JavaScript, including variables, functions, and events.
+
+**MDN Reference:** https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps
 
 ## Conclusion
 
