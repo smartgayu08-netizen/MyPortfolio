@@ -24,6 +24,8 @@
     --error: #B91C1C;
     --success: #15803D;
     --shadow: rgba(0, 0, 0, 0.08);
+    --bar-bg: #172554;      /* header + nav background */
+    --btn-hover: #172554;   /* hover colour for contact button + back-to-top */
 }
 
 body.dark-mode {
@@ -43,6 +45,8 @@ body.dark-mode {
     --error: #FCA5A5;
     --success: #86EFAC;
     --shadow: rgba(0, 0, 0, 0.35);
+    --bar-bg: #0B1220;
+    --btn-hover: #8B5CF6;
 }
 
 /* ---------- Basic page styling ---------- */
@@ -67,7 +71,7 @@ body {
 
 /* ---------- Header ---------- */
 header {
-    background-color: var(--navy);
+    background-color: var(--bar-bg);
     color: white;
     text-align: center;
     padding: 30px 20px;
@@ -75,11 +79,6 @@ header {
 
 header h1 {
     font-size: 32px;
-}
-
-body.dark-mode header,
-body.dark-mode footer {
-    background: #0B1220;
 }
 
 /* ---------- Navigation ---------- */
@@ -93,12 +92,8 @@ nav {
     flex-wrap: wrap;
     gap: 15px;
     padding: 18px;
-    background-color: var(--navy);
+    background-color: var(--bar-bg);
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
-}
-
-body.dark-mode nav {
-    background-color: #0B1220;
 }
 
 nav a {
@@ -198,9 +193,10 @@ body.dark-mode #home {
     max-width: 650px;
 }
 
-.home-greeting {
+/* "#home .home-greeting" is more specific than "#home p", so no !important needed */
+#home .home-greeting {
     color: #DDD6FE;
-    font-size: 13px !important;
+    font-size: 13px;
     font-weight: 600;
     letter-spacing: 2px;
     margin-bottom: 12px;
@@ -278,7 +274,7 @@ body.dark-mode #home {
     color: var(--heading);
 }
 
-/* ---------- Skills ---------- */
+/* ---------- Skills & Projects (shared grid + card base) ---------- */
 .skills-container,
 .projects-container {
     display: grid;
@@ -286,7 +282,8 @@ body.dark-mode #home {
     gap: 25px;
 }
 
-.skill-card {
+.skill-card,
+.project-card {
     background: var(--card-bg);
     padding: 25px;
     border-radius: 12px;
@@ -294,6 +291,7 @@ body.dark-mode #home {
     transition: 0.3s;
 }
 
+/* ---------- Skills ---------- */
 .skill-card h3 {
     color: var(--accent-heading);
     margin-bottom: 15px;
@@ -315,12 +313,7 @@ body.dark-mode #home {
 
 /* ---------- Projects ---------- */
 .project-card {
-    background: var(--card-bg);
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid var(--card-border);
     border-top: 4px solid var(--purple);
-    transition: 0.3s ease;
 }
 
 .project-card h3 {
@@ -435,12 +428,8 @@ body.dark-mode #home {
 }
 
 .contact-form button:hover {
-    background: var(--navy);
+    background: var(--btn-hover);
     transform: translateY(-3px);
-}
-
-body.dark-mode .contact-form button:hover {
-    background: var(--purple);
 }
 
 /* ---------- Back to top button ---------- */
@@ -471,11 +460,7 @@ body.dark-mode .contact-form button:hover {
 }
 
 #back-to-top:hover {
-    background-color: var(--navy);
-}
-
-body.dark-mode #back-to-top:hover {
-    background-color: var(--purple);
+    background-color: var(--btn-hover);
 }
 
 /* ---------- Footer ---------- */
@@ -493,7 +478,7 @@ footer p {
 }
 
 body.dark-mode footer {
-    background: #0B1220;
+    background: var(--bar-bg);
 }
 
 /* ---------- Tablet ---------- */
